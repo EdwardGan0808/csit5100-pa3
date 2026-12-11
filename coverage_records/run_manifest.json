@@ -1,0 +1,14 @@
+{
+  "created_at": "2026-11-06T22:21:59.823206+08:00",
+  "project_root": "C:\\HKUST\\course\\csit5100\\26Assign1-task4",
+  "requested_model": "deepseek-flash",
+  "api_base_url": "http://sccpu6.cse.ust.hk/v1",
+  "api_protocol": "OpenAI Responses (JSON action loop)",
+  "provider_default_settings": true,
+  "iterations_requested": 5,
+  "max_tool_calls_per_phase": 16,
+  "max_failed_runs_per_phase": 3,
+  "max_tests": 100,
+  "max_bytecode_instructions": 20000,
+  "writable_project_file": "C:\\HKUST\\course\\csit5100\\26Assign1-task4\\test\\Task4AgentTest.java"
+}

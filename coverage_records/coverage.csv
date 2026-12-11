@@ -1,0 +1,7 @@
+iteration,phase,line_covered,line_missed,line_total,line_percent,branch_covered,branch_missed,branch_total,branch_percent,test_count,instruction_count,rolled_back,test_source_changed
+0,baseline,1204,38,1242,96.9404,1077,109,1186,90.8094,61,3484,False,True
+1,iteration_1,1204,38,1242,96.9404,1077,109,1186,90.8094,61,3484,True,False
+2,iteration_2,1204,38,1242,96.9404,1077,109,1186,90.8094,61,3484,True,False
+3,iteration_3,1204,38,1242,96.9404,1077,109,1186,90.8094,61,3484,True,False
+4,iteration_4,1204,38,1242,96.9404,1077,109,1186,90.8094,61,3484,True,False
+5,iteration_5,1224,18,1242,98.5507,1145,41,1186,96.543,80,4062,False,True
